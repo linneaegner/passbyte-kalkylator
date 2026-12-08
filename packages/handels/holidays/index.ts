@@ -1,6 +1,7 @@
 import { SUPPORTED_HOLIDAY_YEARS } from "../config"
 import type { EveDayKind } from "../types"
 import { eveDays2026, publicHolidays2026 } from "./2026"
+import { eveDays2027, publicHolidays2027 } from "./2027"
 
 function toDateKey(date: Date): string {
   const y = date.getFullYear()
@@ -14,6 +15,12 @@ function getCalendarForYear(year: number) {
     return {
       publicHolidays: publicHolidays2026,
       eveDays: eveDays2026,
+    }
+  }
+  if (year === 2027) {
+    return {
+      publicHolidays: publicHolidays2027,
+      eveDays: eveDays2027,
     }
   }
   return null
