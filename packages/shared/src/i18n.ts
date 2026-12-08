@@ -2,8 +2,8 @@ export type Language = "sv" | "en"
 
 export const translations = {
   sv: {
-    "page.title": "Passbyte",
-    "page.subtitle": "Är bytet värt det?",
+    "page.title": "Passbyte-kalkylator",
+    "page.subtitle": "Är passbytet värt det? Jämför lön enligt Handelsavtalet.",
     "settings.title": "Dina inställningar",
     "settings.summary": "{area} · {wage}/tim · {tax}% skatt",
     "settings.workArea": "Var jobbar du?",
