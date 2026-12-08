@@ -4,10 +4,10 @@ import { LanguageSwitcher } from "@/components/language-switcher"
 import { ShiftSwapCalculator } from "@/components/shift-swap-calculator"
 import { AGREEMENT_YEAR } from "@passbyte/handels"
 import { useLanguage } from "@/lib/language-context"
+import { HomeSeoIntro } from "@/components/home-seo-intro"
 import { ArrowRightLeft } from "lucide-react"
-import type { ReactNode } from "react"
 
-export function HomePageClient({ intro }: { intro?: ReactNode }) {
+export function HomePageClient() {
   const { t } = useLanguage()
 
   return (
@@ -37,7 +37,7 @@ export function HomePageClient({ intro }: { intro?: ReactNode }) {
             </div>
           </header>
 
-          {intro}
+          <HomeSeoIntro />
 
           <ShiftSwapCalculator />
         </div>

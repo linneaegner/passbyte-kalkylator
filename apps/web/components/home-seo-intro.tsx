@@ -1,22 +1,20 @@
-import { AGREEMENT_YEAR } from "@passbyte/handels"
+"use client"
 
-/** Crawlable Swedish copy for search engines and users without JS. */
+import { AGREEMENT_YEAR } from "@passbyte/handels"
+import { useLanguage } from "@/lib/language-context"
+
 export function HomeSeoIntro() {
+  const { t } = useLanguage()
+  const year = AGREEMENT_YEAR
+
   return (
     <section
-      aria-label="Om Passbyte-kalkylatorn"
+      aria-label={t("seo.intro.aria")}
       className="mb-5 md:mb-6 rounded-xl border border-border/60 bg-muted/30 px-4 py-3 text-sm text-muted-foreground leading-relaxed"
     >
-      <p className="text-foreground font-medium mb-1.5">Passbyte-kalkylator enligt Handelsavtalet</p>
-      <p>
-        Jämför brutto- och nettolön när du byter pass inom butik, lager eller e-handel. Kalkylatorn
-        räknar med OB-tillägg, röda dagar och storhelgsaftnar enligt kollektivavtalet för butik,
-        lager och e-handel (Handels / Svensk Handel), med avtalsår {AGREEMENT_YEAR}.
-      </p>
-      <p className="mt-2">
-        Två pass med samma antal timmar kan betala olika beroende på dag och tid — här ser du om
-        bytet är värt det innan du tackar ja.
-      </p>
+      <p className="text-foreground font-medium mb-1.5">{t("seo.intro.title")}</p>
+      <p>{t("seo.intro.p1", { year })}</p>
+      <p className="mt-2">{t("seo.intro.p2")}</p>
     </section>
   )
 }
