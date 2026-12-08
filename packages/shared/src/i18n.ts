@@ -2,8 +2,8 @@ export type Language = "sv" | "en"
 
 export const translations = {
   sv: {
-    "page.title": "Passbyte",
-    "page.subtitle": "Är bytet värt det?",
+    "page.title": "Passbyte-kalkylator",
+    "page.subtitle": "Är passbytet värt det? Jämför lön enligt Handelsavtalet.",
     "settings.title": "Dina inställningar",
     "settings.summary": "{area} · {wage}/tim · {tax}% skatt",
     "settings.workArea": "Var jobbar du?",
@@ -75,10 +75,16 @@ export const translations = {
       "Vi samlar inte in personuppgifter. Dina inställningar sparas bara lokalt i webbläsaren.",
     "language.label": "Språk",
     "a11y.skipToContent": "Hoppa till innehåll",
+    "seo.intro.aria": "Om Passbyte-kalkylatorn",
+    "seo.intro.title": "Passbyte-kalkylator enligt Handelsavtalet",
+    "seo.intro.p1":
+      "Jämför brutto- och nettolön när du byter pass inom butik, lager eller e-handel. Kalkylatorn räknar med OB-tillägg, röda dagar och storhelgsaftnar enligt kollektivavtalet för butik, lager och e-handel (Handels / Svensk Handel), med avtalsår {year}.",
+    "seo.intro.p2":
+      "Två pass med samma antal timmar kan betala olika beroende på dag och tid — här ser du om bytet är värt det innan du tackar ja.",
   },
   en: {
     "page.title": "Shift swap",
-    "page.subtitle": "Is the swap worth it?",
+    "page.subtitle": "Is the swap worth it? Compare pay under the Handels agreement.",
     "settings.title": "Your settings",
     "settings.summary": "{area} · {wage}/hr · {tax}% tax",
     "settings.workArea": "Where do you work?",
@@ -150,6 +156,12 @@ export const translations = {
       "We do not collect personal data. Your settings are stored locally in your browser only.",
     "language.label": "Language",
     "a11y.skipToContent": "Skip to content",
+    "seo.intro.aria": "About the shift swap calculator",
+    "seo.intro.title": "Shift swap calculator for the Handels agreement",
+    "seo.intro.p1":
+      "Compare gross and net pay when you swap shifts in retail, warehouse or e-commerce. The calculator includes unsociable-hours pay (OB), public holidays and eve days under the Swedish Handels retail, warehouse and e-commerce collective agreement (agreement year {year}).",
+    "seo.intro.p2":
+      "Two shifts with the same hours can pay differently depending on day and time — here you can see if the swap is worth it before you say yes.",
   },
 } as const
 
