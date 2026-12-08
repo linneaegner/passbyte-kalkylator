@@ -27,6 +27,22 @@ describe("calculateSalary", () => {
     expect(result.grossSalary).toBeCloseTo(result.totalHours * 160.4 * 2, 1)
   })
 
+  it("stödjer röda dagar under 2027 utan varning", () => {
+    const result = calculateSalary(
+      shift({ date: new Date(2027, 0, 1), workArea: "Butik", startTime: "08:00", endTime: "16:00" }),
+    )
+    expect(result.obPay).toBeCloseTo(result.totalHours * 160.4, 1)
+    expect(result.warnings).toEqual([])
+  })
+
+  it("räknar påskafton 2027 som vanlig lördag för lager", () => {
+    const result = calculateSalary(
+      shift({ date: new Date(2027, 2, 27), workArea: "Lager", startTime: "08:00", endTime: "10:00" }),
+    )
+    expect(result.obPay).toBeCloseTo(result.totalHours * 160.4 * 0.4, 1)
+    expect(result.warnings).toEqual([])
+  })
+
   it("räknar OB över midnatt på flera kalenderdagar", () => {
     const result = calculateSalary(
       shift({
